@@ -1,10 +1,10 @@
 # BlueApp
 
-1. Opis
-2. Technologie
-3. Architektura aplikacji
-4. Setup bazy danych PostgreSQL 
-5. Struktura w Eclipse
-6. Rezultat
-7. Instalacja
-8. Dodatkowe informacje
+1. Description
+2. Technologies
+3. Architecture
+4. Database set up PostgreSQL 
+5. Structure in Eclipse
+6. Results
+7. Installation
+8. Additional information
